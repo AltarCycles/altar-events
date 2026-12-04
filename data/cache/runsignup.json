@@ -1,4 +1,30 @@
 {
- "at": "2026-12-03T11:36:30.974443+00:00",
- "events": []
+ "at": "2026-12-04T17:58:51.252048+00:00",
+ "events": [
+  {
+   "title": "Pedal the Gap",
+   "start": "2027-08-21T00:00:00",
+   "end": "2027-08-21T00:00:00",
+   "all_day": false,
+   "url": "https://runsignup.com/Race/TN/CumberlandGap/PedalTheGap",
+   "description": "Pedal the Gap is a first year cycling event, with the staging point the historic town of Cumberland Gap, TN. Five route distance options are offered, ranging from the beginner friendly 20 miler up to the 77 mile route that includes the famous Pinnacle climb. Those choosing the Pinnacle (77 or 55 mile options) will enter Kentucky through the mile long Cumberland Gap tunnel to Cumberland Gap National Park, where they will start the 3.1 mile/6.6 % \"classic mountain\" climb to the famous Pinnacle overlook. After conquering the double digit grade switchbacks, cyclists are treated to breathtaking views of Kentucky, Tennessee, and Virginia. After climbing the Pinnacle, cyclists will travel back through the tunnel into TN, and can choose from two flat to rolling loops that will give them a total ri",
+   "venue": "Colwyn Avenue",
+   "city": "Cumberland Gap",
+   "state": "TN",
+   "lat": null,
+   "lng": null,
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-268262-1764687642.5775-0.bPlV8A.jpg",
+   "pre_geofenced": true,
+   "source": "runsignup",
+   "source_name": "RunSignup",
+   "source_url": "https://runsignup.com/",
+   "trust": 60,
+   "bucket": "local",
+   "category": "race",
+   "category_basis": "rule",
+   "discipline": "other",
+   "uid": "f7f07ff43f1fd500",
+   "last_seen": "2026-12-04"
+  }
+ ]
 }
