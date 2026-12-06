@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T17:59:50.627085+00:00",
+ "at": "2026-12-06T17:53:00.999382+00:00",
  "events": [
   {
    "title": "Pedal the Gap",
@@ -24,7 +24,32 @@
    "category_basis": "rule",
    "discipline": "other",
    "uid": "f7f07ff43f1fd500",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
+  },
+  {
+   "title": "RC and Moonpie Downhill Mile",
+   "start": "2027-04-17T00:00:00",
+   "end": "2027-04-17T00:00:00",
+   "all_day": false,
+   "url": "https://runsignup.com/Race/SC/Clemson/RCMoonpiePresidentialDownhillRun",
+   "description": "Clemson, SC RC & MoonPie Presidential Downhill Mile 1 MILE One mile downhill with a sweet Southern twist \ud83e\udd64\ud83c\udf15\ud83d\udc05 Sat, Apr 17 2027 11:00 AM start President's Home Clemson, SC A fast, fun, and uniquely Southern tradition: a one mile downhill with a sweet (and slightly chaotic) twist. About the Race After a successful return last year, one of Clemson's most legendary races is back once again. The RC & MoonPie Presidential Downhill Mile returns as a fast, fun, and uniquely Southern tradition... a one mile downhill with a sweet (and slightly chaotic) twist. The race honors former Clemson President R.C. Edwards and his wife, Louise \"MoonPie\" Edwards. Their legacy lives on through one of Clemson's most beloved and joyfully unconventional traditions. After last year's comeback, we're doing it again: l",
+   "venue": "President's Home",
+   "city": "Clemson",
+   "state": "SC",
+   "lat": null,
+   "lng": null,
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245621-1771532497.1684-0.bPL3dr.png",
+   "pre_geofenced": true,
+   "source": "runsignup",
+   "source_name": "RunSignup",
+   "source_url": "https://runsignup.com/",
+   "trust": 60,
+   "bucket": "local",
+   "category": "race",
+   "category_basis": "rule",
+   "discipline": "mtb",
+   "uid": "0b778e14039445a9",
+   "last_seen": "2026-12-06"
   }
  ]
 }

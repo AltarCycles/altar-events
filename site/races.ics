@@ -9,7 +9,7 @@ X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:Mills River WBL 2026
 DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:056038f5f07ab00e@altar.bike
 CATEGORIES:race
 DESCRIPTION:Runs 5 Dec 2026 to 26 Dec 2026. 10am start from Mills River Br
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:Bike Park Royale: Winter Enduro Series ROUND 1
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:0f0a01e756b3d352@altar.bike
 CATEGORIES:race
 DESCRIPTION:EVENT OVERVIEW The Kanuga Bike Park Royale is a three-round wi
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Bike Park Royale: Winter Enduro Series ROUND 2
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:8f9729f44dc60bb3@altar.bike
 CATEGORIES:race
 DESCRIPTION:EVENT OVERVIEW The Kanuga Bike Park Royale is a three-round wi
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Stage Race
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:d3258e3b4cd45a6b@altar.bike
 CATEGORIES:race
 DESCRIPTION:Pisgah Stage Race is now running as a Three-Day Race. It's not
@@ -99,31 +99,79 @@ BEGIN:VEVENT
 SUMMARY:Bootlegger
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270417
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:f0fa19e43a2adce0@altar.bike
 CATEGORIES:race
-DESCRIPTION:Two gravel routes through the Wilson Creek Gorge AT A GLANCE 5
- 8 or 85 Miles\, your choice 7\,250 Feet of climbing on the long route 4\,5
- 00 Feet of climbing on the short route 2 Routes through the Wilson Creek G
- orge Start and Finish in downtown Lenoir Car / van camping in Lenoir encou
- raged COURSE Bootlegger 58 mile course: https://ridewithgps.com/routes/462
- 61937 Map and GPX files are available for download at the bottom of this p
- age. Bootlegger 85 mile course: https://ridewithgps.com/routes/54563068 Ma
- p and GPX files are available for download at the bottom of this page. SCH
- EDULE OF EVENTS Friday 5:00PM-10:00PM – SIGN-IN OPEN\, 1016 HARPER AVE S
- aturday 5:30AM-7:30AM – SIGN-IN OPEN Saturday 7:45AM – RACER MEETING A
- T THE START Saturday 8:00AM – POLICE-LED NEUTRAL START Saturday 1:00PM 
- – 58-MILE A\n\nMore: http://www.BikeReg.com/bootlegger-2027\n\nSource: B
- ikeReg\n\nListed by Altar Cycles — altar.bike/calendar
+DESCRIPTION:The Bootlegger 85 is gravel racing at its finest\, deep in the
+  Grandfather Ranger District of Pisgah National Forest\, the wilder side o
+ f Pisgah. Choose 58 or 85 miles of rugged gravel through the Wilson Creek 
+ Gorge\, with huge climbs\, fast descents\, a river you'll want to come bac
+ k to\, and waterfalls right beside the road. After a police-led neutral ro
+ ll-out from downtown Lenoir\, you'll head deep into the forest\, with stee
+ p wooded walls above you and the river close by\, and it feels like real b
+ ackcountry. Riders on the 85-mile route continue past Coffey's General Sto
+ re to the famous Maple Sally Road. Pick your distance when you register\, 
+ because that's the route you'll ride all day. Then the forest gives way to
+  downtown Lenoir. You'll finish right in the middle of the City of Lenoir'
+ s bicycl\n\nMore: http://www.BikeReg.com/bootlegger-2027\n\nSource: BikeRe
+ g\n\nListed by Altar Cycles — altar.bike/calendar
 GEO:35.9132554;-81.5406276
 LOCATION:100 Boundary St NW\, Lenoir\, NC
 URL:http://www.BikeReg.com/bootlegger-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:King and Queen of Pisgah Series
+DTSTART;VALUE=DATE:20270417
+DTSTAMP:20261206T175325Z
+UID:4f29f83a8e735c16@altar.bike
+CATEGORIES:race
+DESCRIPTION:Runs 17 Apr 2027 to 2 Oct 2027. One pass. Six races. One crown
+ . Get your PMBAR entry today. PMBAR sells out the day a la carte registrat
+ ion opens on February 12\, 2027. The Season Pass includes your PMBAR team-
+ of-two entry and is on sale now\, so you can skip the rush and never worry
+  about getting shut out. The Pisgah Productions Season Pass gets you into 
+ every race in the King and Queen of Pisgah Series\, and puts you in the hu
+ nt for the belt buckle. Gravel through the Wilson Creek Gorge. Map-and-com
+ pass navigation deep in Pisgah's backcountry. Fifty kilometers of singletr
+ ack out of Camp Grier\, timed enduro stages the next morning\, a monster g
+ ravel day that crosses into the Nantahala\, and 65 miles of Pisgah classic
+ s at the 111 to close it out. Buy it once\, show up\, and race. AT A GLANC
+ E 6 races on one pass 4 kinds of racin\n\nMore: http://www.BikeReg.com/kin
+ g-of-pisgah-2027\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.bi
+ ke/calendar
+GEO:35.2549903095858;-82.6935794942341
+LOCATION:Pisgah Forest\, NC
+URL:http://www.BikeReg.com/king-of-pisgah-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RC and Moonpie Downhill Mile
+DTSTART:20270417T000000
+DTEND:20270417T000000
+DTSTAMP:20261206T175325Z
+UID:0b778e14039445a9@altar.bike
+CATEGORIES:race
+DESCRIPTION:Clemson\, SC RC & MoonPie Presidential Downhill Mile 1 MILE On
+ e mile downhill with a sweet Southern twist 🥤🌕🐅 Sat\, Apr 17 2027
+  11:00 AM start President's Home Clemson\, SC A fast\, fun\, and uniquely 
+ Southern tradition: a one mile downhill with a sweet (and slightly chaotic
+ ) twist. About the Race After a successful return last year\, one of Clems
+ on's most legendary races is back once again. The RC & MoonPie Presidentia
+ l Downhill Mile returns as a fast\, fun\, and uniquely Southern tradition.
+ .. a one mile downhill with a sweet (and slightly chaotic) twist. The race
+  honors former Clemson President R.C. Edwards and his wife\, Louise "MoonP
+ ie" Edwards. Their legacy lives on through one of Clemson's most beloved a
+ nd joyfully unconventional traditions. After last year's comeback\, we're 
+ doing it again: l\n\nMore: https://runsignup.com/Race/SC/Clemson/RCMoonpie
+ PresidentialDownhillRun\n\nSource: RunSignup\n\nListed by Altar Cycles —
+  altar.bike/calendar
+LOCATION:President's Home\, Clemson\, SC
+URL:https://runsignup.com/Race/SC/Clemson/RCMoonpiePresidentialDownhillRun
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spartanburg Criterium
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270430
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:5a8ee1ac9aef9e00@altar.bike
 CATEGORIES:race
 DESCRIPTION:REGISTER TO BE A USA CRITS D1 TEAM - Register on BikeReg SPART
@@ -147,23 +195,23 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Mountain Bike Adventure Race
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270501
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:996261671a499518@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Pisgah Mountain Bike Adventure Race. The ORIGINAL single s
- port adventure race. AT A GLANCE 50–80 Miles\, by your own route 15\,000
-  Feet of climbing\, up to 4 of 5 Secret checkpoints to finish 15 min To se
- ll out\, every year SCHEDULE OF EVENTS Friday 5:00PM-10:00PM – SIGN-IN O
- PEN Saturday 5:30AM-7:30AM – SIGN-IN OPEN Saturday 7:45AM – MANDATORY 
- RACER MEETING Saturday 8:00AM – RACE START\, CHECKPOINTS REVEALED Saturd
- ay 10:00PM – FINAL CUTOFF Saturday After you finish – BURRITOS\, BEVER
- AGES\, STORIES RULES Have Fun! It is the first rule for a reason. Know the
-  rules before race morning. Not knowing a rule will not change a ruling. S
- tick with your partner at all times. You start as a team and you finish as
-  a team. Keep your bike and all required gear with you for the entire race
- . Wear an approved \n\nMore: http://www.BikeReg.com/pisgah-mountain-bike-a
- dventure-race-2027\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.
- bike/calendar
+ port adventure race. SCHEDULE OF EVENTS Friday 5:00PM-10:00PM – SIGN-IN 
+ OPEN Saturday 5:30AM-7:30AM – SIGN-IN OPEN Saturday 7:45AM – MANDATORY
+  RACER MEETING Saturday 8:00AM – RACE START\, CHECKPOINTS REVEALED Satur
+ day 10:00PM – FINAL CUTOFF Saturday After you finish – BURRITOS\, BEVE
+ RAGES\, STORIES RULES Have Fun! It is the first rule for a reason. Know th
+ e rules before race morning. Not knowing a rule will not change a ruling. 
+ Stick with your partner at all times. You start as a team and you finish a
+ s a team. Keep your bike and all required gear with you for the entire rac
+ e. Wear an approved helmet whenever you are riding. Visit the checkpoints 
+ in any order you like. Reach four of the five checkpoints to be an officia
+ l finisher. R\n\nMore: http://www.BikeReg.com/pisgah-mountain-bike-adventu
+ re-race-2027\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.bike/c
+ alendar
 GEO:35.2830246;-82.7218935
 LOCATION:1284 Pisgah Hwy\, Pisgah Forest\, NC
 URL:http://www.BikeReg.com/pisgah-mountain-bike-adventure-race-2027
@@ -172,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Carolina Reaper Road Race
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270515
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:6cb81637a4faee67@altar.bike
 CATEGORIES:race
 DESCRIPTION:Please visit www.reaperroadrace.com for more information.\n\nM
@@ -186,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Stump Jump
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270516
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:c0f72f09aeb77016@altar.bike
 CATEGORIES:race
 DESCRIPTION:More: http://www.BikeReg.com/stump-jump\n\nSource: BikeReg\n\n
@@ -200,7 +248,7 @@ SUMMARY:Gran Fondo Asheville\, p/b Applewood Manor Foundation\, a SENA Gra
  n Fondo National Series event
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270718
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:19cc3e2cb7f4ed33@altar.bike
 CATEGORIES:race
 DESCRIPTION:THIS REGISTRATION IS FOR 2027 THESE DETAILS ARE FOR 2026 EVENT
@@ -224,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:HARDford 50 and HARDERford 75
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270801
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:fbb7b952544d9b16@altar.bike
 CATEGORIES:race
 DESCRIPTION:Riders have two course options: The HARDford 50 and the HARDER
@@ -248,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:Boone Gran Fondo\, a SENA Gran Fondo National Series event
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270808
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:eaf10f6e0cd70f9a@altar.bike
 CATEGORIES:race
 DESCRIPTION:THIS REGISTRATION IS FOR THE 2027 EVENT DETAILS BELOW SUBJECT 
@@ -272,22 +320,22 @@ BEGIN:VEVENT
 SUMMARY:Old Fort Fifty
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270814
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:574c90ce85701ccd@altar.bike
 CATEGORIES:race
-DESCRIPTION:Race all day. Camp all weekend. Bring the whole family. AT A G
- LANCE 30.9 Miles (that’s 50K) 4\,874 Feet of climbing 2 Stocked rest are
- as Fri–Mon Camp open at Camp Grier COURSE Old Fort Fifty https://ridewit
- hgps.com/routes/56305267 Map and GPX files are available for download at t
- he bottom of this page. SCHEDULE OF EVENTS Friday 10:00AM – CAMPING & BU
- NKHOUSES OPEN Friday 5:00PM-10:00PM – SIGN-IN Saturday 5:30AM-7:30AM –
-  SIGN-IN\; DROP BAGS DUE BY 7:30 Saturday 7:45AM – PRE-RACE MEETING Satu
- rday 8:00AM – RACE START Saturday 1:00PM – AWARDS\, BURGERS OFF THE GR
- ILL Saturday 8:00PM – RACE CUTOFF Sunday All day – PISGAH ENDURO Monda
- y 2:00PM – CAMP CLOSES RULES Have Fun! Grin your way down Kitsuma. Cycli
- sts: keep an approved helmet on whenever you are on the bike. Fellow racer
- s can help each other o\n\nMore: http://www.BikeReg.com/old-fort-fifty-202
- 7\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.bike/calendar
+DESCRIPTION:Race all day. Camp all weekend. Bring the whole family. The Ol
+ d Fort Fifty is 50K (30.9 miles) of XC racing through the Old Fort\, NC ar
+ ea. Ride it or RUN it. It mixes the classics\, Kitsuma and Star Gap\, with
+  future classics like the flowy Gateway Trail System\, built by the G5 Tra
+ il Collective\, and the rugged Bernard Mountain Trail. With 4\,874 ft of c
+ limbing it's no walk in the park\, but the finish is pure summer camp. Rac
+ e weekend is based at historic Camp Grier\, where tent camping\, bunkhouse
+ s and RV sites start at just $20 a night\, and there's a pool\, a lake and
+  plenty of room for the whole family. Spend the weekend at historic Camp G
+ rier: stay Saturday\, eat a burger hot off the grill\, and line up for the
+  Pisgah Enduro on Sunday. The Old Fort Fifty is just day ONE of the weeken
+ d's fun! AT\n\nMore: http://www.BikeReg.com/old-fort-fifty-2027\n\nSource:
+  BikeReg\n\nListed by Altar Cycles — altar.bike/calendar
 GEO:35.6462044;-82.1927674
 LOCATION:985 Camp Grier Rd\, Old Fort\, NC
 URL:http://www.BikeReg.com/old-fort-fifty-2027
@@ -296,22 +344,22 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Enduro
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270815
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:903f0caa2f7afb82@altar.bike
 CATEGORIES:race
 DESCRIPTION:Fast! Fast! Fast! Rocky\, rooty and technical. Bring your big 
- bike. AT A GLANCE 4 Timed stages on one loop 5\,000 Feet of timed descendi
- ng 2\,165 Feet down the 3.7-mile queen stage Fri–Mon Camp open at Camp G
- rier COURSE Pisgah Enduro Map and GPX files are available for download at 
- the bottom of this page. SCHEDULE OF EVENTS Friday 10:00AM – CAMPING & B
- UNKHOUSES OPEN Saturday All day – OLD FORT FIFTY (RACE BOTH!) Saturday 5
- :00PM-10:00PM – ENDURO SIGN-IN Sunday 9:00AM – RACER MEETING & START\,
-  CAMP GRIER Sunday – THE LOOP: STAGE 1 IN THE GATEWAY TRAILS\, CURTIS CR
- EEK CLIMB\, BLUE RIDGE PARKWAY\, STAGES 2–4 BACK TO CAMP Sunday 5:00PM 
- – AWARDS\, BURGERS OFF THE GRILL Monday 2:00PM – CAMP CLOSES RULES Hav
- e Fun! Only the downhills are timed\, so enjoy the climbs with your friend
- s. Keep your helmet on at \n\nMore: http://www.BikeReg.com/pisgah-enduro-2
- 027\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.bike/calendar
+ bike. The Pisgah Enduro has a brand-new course. No more hiking your bike u
+ p the stages\, waiting in a field at the top for the last rider\, then rac
+ ing back down the way you came in. Now it's one big loop: four timed stage
+ s and 5\,000 ft of timed descending\, from the high country of the Blue Ri
+ dge Parkway back down to Camp Grier. The loop leaves Camp Grier for Stage 
+ 1 in the Gateway Trail System\, then climbs Curtis Creek to the Blue Ridge
+  Parkway and rolls five miles along the Parkway's famous long views to the
+  start of Stage 2. At 5\,142 ft\, Stage 2 starts in the shadow of Mt. Mitc
+ hell\, the highest peak east of the Mississippi\, just 4.3 miles away and 
+ about 1\,500 ft higher. It's the queen stage: 3.7 miles and 2\,165 ft of d
+ escending \n\nMore: http://www.BikeReg.com/pisgah-enduro-2027\n\nSource: B
+ ikeReg\n\nListed by Altar Cycles — altar.bike/calendar
 GEO:35.646372;-82.192121
 LOCATION:985 Camp Grier Rd\, Old Fort\, NC
 URL:http://www.BikeReg.com/pisgah-enduro-2027
@@ -320,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:Gravel Roll - The Holler in Walhalla
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270821
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:578d116d110cb6d2@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Gravel Roll is Hollerin' for more in Walhalla in 2027! Gua
@@ -344,7 +392,7 @@ BEGIN:VEVENT
 SUMMARY:Pedal the Gap
 DTSTART:20270821T000000
 DTEND:20270821T000000
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:f7f07ff43f1fd500@altar.bike
 CATEGORIES:race
 DESCRIPTION:Pedal the Gap is a first year cycling event\, with the staging
@@ -367,56 +415,79 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Monster-Cross Challenge
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270911
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:b200a71231055f5c@altar.bike
 CATEGORIES:race
 DESCRIPTION:Tremendous climbs\, white-knuckle descents and roads you’ve 
- probably never ridden. NEW this year: a 27-mile route. AT A GLANCE 27 Mile
- s on the NEW route (3\,000+ ft) 69 Miles on the classic 8\,777 Feet of cli
- mbing on the classic 4 Stocked rest areas on the 69 COURSE Pisgah Monster 
- Cross Challenge 27 mile course: https://ridewithgps.com/routes/58023187 Ma
- p and GPX files are available for download at the bottom of this page. Pis
- gah Monster Cross Challenge 69 mile course: ttps://ridewithgps.com/routes/
- 49409140 Map and GPX files are available for download at the bottom of thi
- s page. SCHEDULE OF EVENTS Friday 5:00PM-10:00PM – REGISTRATION & SIGN-I
- N Saturday 5:30AM-7:30AM – REGISTRATION & SIGN-IN Saturday 7:45AM – RA
- CER MEETING Saturday 8:00AM – START (27 & 69) Saturday 2:00PM – AWARDS
-  Saturday 10:\n\nMore: http://www.BikeReg.com/pisgah-monster-cross-challen
- ge-2027\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.bike/calend
- ar
+ probably never ridden. NEW this year: a 27-mile route. The Pisgah Monster-
+ Cross Challenge is the longest-running gravel event in western North Carol
+ ina\, and it still takes you places you've probably never been. The route 
+ crosses from the Pisgah National Forest into the Nantahala and back into P
+ isgah\, and it gets about as remote as you can get. Expect tremendous clim
+ bs and white-knuckle descents. With 8\,777 ft of climbing on a mix of grav
+ el and paved roads\, the 69-mile course is truly a monster. New this year:
+  a 27-mile route. It isn't exactly tame\, with over 3\,000 ft of climbing
+ \, but it's perfect if you aren't feeling the 69. Both start and finish ne
+ ar Davidson River Campground\, both run rain or shine\, and both end at th
+ e same post\n\nMore: http://www.BikeReg.com/pisgah-monster-cross-challenge
+ -2027\n\nSource: BikeReg\n\nListed by Altar Cycles — altar.bike/calendar
 GEO:35.2830246;-82.7218935
 LOCATION:1284 Pisgah Hwy\, Pisgah Forest\, NC
 URL:http://www.BikeReg.com/pisgah-monster-cross-challenge-2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pisgah 111 / 555
+SUMMARY:Pisgah 111
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271002
-DTSTAMP:20261205T180006Z
-UID:f6fb2bcb9eae90d0@altar.bike
+DTSTAMP:20261206T175325Z
+UID:89f207cdb8d61b7c@altar.bike
 CATEGORIES:race
-DESCRIPTION:PISGAH 111K Since 2012\, a true endurance XXC classic. 65+ mil
- es\, 10\,188 ft of climbing\, and no map reading skills needed. AT A GLANC
- E 65+ Miles 10\,188 Feet of climbing 4 Stocked rest areas 0 Map reading re
- quired COURSE Pisgah 111: https://ridewithgps.com/routes/49423203 Map and 
- GPX files are available for download at the bottom of this page. SCHEDULE 
- OF EVENTS Friday 5:00PM-10:00PM – SIGN-IN Saturday 5:30AM-7:30AM – SIG
- N-IN Saturday 7:45AM – MANDATORY RACER MEETING Saturday 8:00AM – START
- : PISGAH 111 & 555 Saturday 5:00PM – 111 AWARDS Saturday 7:00PM – FRON
- T LIGHTS REQUIRED Saturday 10:00PM – FINAL CUTOFF RULES Have Fun! Turn t
- he volume up and enjoy every mile. Keep an approved helmet on whenever you
-  are on the bike. Fellow racers can help each other on course. Outside sup
- port is not allow\n\nMore: http://www.BikeReg.com/pisgah-111-555-2027\n\nS
- ource: BikeReg\n\nListed by Altar Cycles — altar.bike/calendar
+DESCRIPTION:Turn the volume up to 111. Since 2012\, the Pisgah 111 has bee
+ n a true endurance XXC classic: one huge day of 65+ miles of singletrack a
+ nd gravel roads with 10\,188 ft of climbing through all the Pisgah classic
+ s. Black Mountain\, Turkey Pen Gap\, Laurel Mountain and Pilot Rock are al
+ l on the menu\, with a big North Mills River loop thrown in for good measu
+ re. No map reading skills needed\; just follow the arrows. Four fully stoc
+ ked rest areas with neutral support keep you rolling\, and drop bags may b
+ e sent to the rest areas. Save something for the end: you'll descend the e
+ ntire Black Mountain Trail to the finish: 2\,200 ft of descending in the l
+ ast 5 miles. The 111 runs in conjunction with the Pisgah 555\, starting an
+ d finishing together near Davidson River Campground. For many riders\, it'
+ s the bi\n\nMore: http://www.BikeReg.com/pisgah-111-2027\n\nSource: BikeRe
+ g\n\nListed by Altar Cycles — altar.bike/calendar
 GEO:35.2843490812761;-82.7255616999077
 LOCATION:1276 Pisgah Hwy\, Pisgah Forest\, NC
-URL:http://www.BikeReg.com/pisgah-111-555-2027
+URL:http://www.BikeReg.com/pisgah-111-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pisgah 555
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271002
+DTSTAMP:20261206T175325Z
+UID:47eb7281eda5fd79@altar.bike
+CATEGORIES:race
+DESCRIPTION:Pisgah's greatest hits. Ride it or run it. The Pisgah 555 is t
+ he Pisgah District's greatest hits in one nearly 100% singletrack day. Rid
+ e it or RUN it\, but don't let the shorter distance fool you: 39.7 miles p
+ acks a 7\,324 ft elevation punch through Black Mountain\, Turkey Pen Gap a
+ nd Laurel Mountain/Pilot Rock\, the trails that put Pisgah on the map\, fr
+ amed by the first fall color of the season. Then battle it out with your f
+ ellow racers on a ~5-mile\, 2\,200 ft descent to the finish. Three rest ar
+ eas with food\, first aid and support (plus drop bags) keep you going\, an
+ d the shared race day with the Pisgah 111 makes it a party. Looking for so
+ mething bigger? The 111 is on the same day: register for it separately at 
+ bikereg.com/pisgah-111-2027 . Get your Davidson River Campground reservati
+ on soon\n\nMore: http://www.BikeReg.com/pisgah-555-2027\n\nSource: BikeReg
+ \n\nListed by Altar Cycles — altar.bike/calendar
+GEO:35.2843490812761;-82.7255616999077
+LOCATION:1276 Pisgah Hwy\, Pisgah Forest\, NC
+URL:http://www.BikeReg.com/pisgah-555-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2027 Gran Fondo Hincapie-Greenville
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271016
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:283a9ed4782a297c@altar.bike
 CATEGORIES:race
 DESCRIPTION:Not sure which distance is right for you? Visit our website to
@@ -432,7 +503,7 @@ BEGIN:VEVENT
 SUMMARY:The Middle Fork Fondo 2027
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271030
-DTSTAMP:20261205T180006Z
+DTSTAMP:20261206T175325Z
 UID:d2354fbdeb60f57a@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Middle Fork Fondo 2027 benefits Bikes 4 Kids NC\, supporti
@@ -451,5 +522,29 @@ DESCRIPTION:The Middle Fork Fondo 2027 benefits Bikes 4 Kids NC\, supporti
 GEO:35.3804629;-82.5654982
 LOCATION:336 Banner Farm Rd\, Mills River\, NC
 URL:http://www.BikeReg.com/the-middle-fork-fondo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pisgah DOUBLE DARE
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+DTSTAMP:20261206T175325Z
+UID:c6c5692214b88562@altar.bike
+CATEGORIES:race
+DESCRIPTION:2027 DATE AND VENUE TBD. The date\, base camp and registration
+  opening will be announced soon. Watch pisgahproductions.com for updates\,
+  and start recruiting your partner. We dare you. Then we double dare you. 
+ The easiest race of the season\, or the hardest. You decide. The DOUBLE DA
+ RE gives two-person teams two 12-hour periods to reach as many checkpoints
+  as they can. Each day there are ten checkpoints hidden at landmarks acros
+ s Pisgah National Forest\, and one of them is mandatory. The team with the
+  most checkpoints in the least time wins. That makes the DOUBLE DARE the m
+ ost flexible race of the season. Hit just the mandatory checkpoint each da
+ y and enjoy a big\, beautiful ride in the woods. Go for all ten\, both day
+ s\, and it might be the hardest thing you ever do on a bike. Teams in the 
+ runni\n\nMore: http://www.BikeReg.com/pisgah-double-dare-2027\n\nSource: B
+ ikeReg\n\nListed by Altar Cycles — altar.bike/calendar
+GEO:35.2844925407938;-82.8203944998303
+LOCATION:TBD\, Brevard\, NC
+URL:http://www.BikeReg.com/pisgah-double-dare-2027
 END:VEVENT
 END:VCALENDAR
