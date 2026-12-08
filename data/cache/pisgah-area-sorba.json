@@ -1,27 +1,6 @@
 {
- "at": "2026-12-07T22:52:15.085012+00:00",
+ "at": "2026-12-08T21:22:47.916034+00:00",
  "events": [
-  {
-   "title": "2026 Annual Meeting",
-   "start": "2026-12-07T17:30:00",
-   "end": "2026-12-07T19:30:00",
-   "all_day": false,
-   "url": "https://www.pisgahareasorba.org/",
-   "description": "Join Pisgah Area SORBA for our Annual Meeting as we vote in our 2027 Board of Directors, share updates on our projects, programs, and plans for the year ahead. We will also be hosting a panel discussion about this History of Pisgah. Come on out to connect with the local trail community and learn how we\u2019re working together to build and maintain better trails across Western North Carolina! No RSVP is required. Date: Monday, December 7th Time: 5:30pm - 7:30pm (panel will begin at 6:30pm) Location: The Mule at Devils Foot in Asheville",
-   "venue": "131 Sweeten Creek Rd, Asheville, NC 28803, USA",
-   "city": "Asheville",
-   "state": "NC",
-   "source": "pisgah-area-sorba",
-   "source_name": "Pisgah Area SORBA",
-   "source_url": "https://www.pisgahareasorba.org/",
-   "trust": 80,
-   "bucket": "local",
-   "category": "advocacy",
-   "category_basis": "rule",
-   "discipline": "mtb",
-   "uid": "c6d926388b7bb98b",
-   "last_seen": "2026-12-07"
-  },
   {
    "title": "Bent Creek work day with CMC!",
    "start": "2027-03-11T09:00:00",
@@ -41,7 +20,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "10e5e360fcddd515",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   }
  ]
 }
