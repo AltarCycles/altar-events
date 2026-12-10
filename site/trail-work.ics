@@ -7,10 +7,32 @@ X-WR-CALNAME:WNC Trail Work Days — Altar Cycles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:Bent Creek NICA Dig Day
+DTSTART:20261212T130000
+DTEND:20261212T160000
+DTSTAMP:20261210T000543Z
+UID:19924bb04c3cf569@altar.bike
+CATEGORIES:trail-work
+DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! We're excited to 
+ join forces with our local NICA Team\, the Pisgah Rage\, as we work togeth
+ er to maintain and improve the trails we all love. No experience is necess
+ ary—our crew leaders will provide tools\, guidance\, and instruction. We
+ ’ll meet at the Campground Connector and head out from there to work on 
+ the trails. What to Bring: Long pants\, boots that cover your ankles\, glo
+ ves\, water\, snacks\, hardhat (bike helmets DO NOT count\, but climbing h
+ elmets do)\, safety glasses. All hardhats\, gloves and safety glasses can 
+ be provided if needed. All tools will be provided Date: Saturday\, Decembe
+ r 12th Time: 1pm - 4pm Meeting Location: Campground Connector in Bent Cree
+ k Trail: Little Hickory Top\n\nMore: https://www.pisgahareasorba.org/\n\nS
+ ource: Pisgah Area SORBA\n\nListed by Altar Cycles — altar.bike/calendar
+LOCATION:Campground Connector
+URL:https://www.pisgahareasorba.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bent Creek work day with CMC!
 DTSTART:20270311T090000
 DTEND:20270311T120000
-DTSTAMP:20261208T212323Z
+DTSTAMP:20261210T000543Z
 UID:10e5e360fcddd515@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! Meeting location 

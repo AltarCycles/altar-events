@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T21:23:04.952086+00:00",
+ "at": "2026-12-10T00:05:22.567727+00:00",
  "events": [
   {
    "title": "Bike Park Royale: Winter Enduro Series ROUND 1",
@@ -28,7 +28,7 @@
    "discipline": "mtb",
    "uid": "0f0a01e756b3d352",
    "distance_mi": 22.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "CCNS Winter Training Camp Deposit Week 1 (Week 1: February 21\u201327)",
@@ -58,7 +58,7 @@
    "discipline": "other",
    "uid": "94f1fbe486a9f458",
    "distance_mi": 52.3,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Bike Park Royale: Winter Enduro Series ROUND 2",
@@ -87,7 +87,7 @@
    "discipline": "mtb",
    "uid": "8f9729f44dc60bb3",
    "distance_mi": 22.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "CCNS Winter Training Camp Deposit Week 2 (Feb 28th - Mar 6th)",
@@ -117,7 +117,36 @@
    "discipline": "other",
    "uid": "7bfe8cfcafdaeab5",
    "distance_mi": 53.5,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Gravity Carolinas ENDURO RD 1 - Kanuga",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "all_day": true,
+   "url": "http://www.BikeReg.com/gc1",
+   "description": "Please head to gravitycarolinas.com for all event info.",
+   "venue": "1249 Kanuga Lake Rd",
+   "city": "Hendersonville",
+   "state": "NC",
+   "lat": 35.2663306,
+   "lng": -82.51352,
+   "image": "/BR/VirtualImages/EventLogos/ac66e9e5-9e6f-4edf-ad1a-7414c7656bac.png",
+   "discipline_hint": "Mountain Bike",
+   "tags": [
+    "Mountain Bike"
+   ],
+   "source": "bikereg",
+   "source_name": "BikeReg",
+   "source_url": "https://www.bikereg.com/",
+   "trust": 60,
+   "bucket": "local",
+   "category": "race",
+   "category_basis": "rule",
+   "discipline": "mtb",
+   "uid": "bbc3b87e9ed80b6a",
+   "distance_mi": 22.8,
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah Stage Race",
@@ -146,7 +175,7 @@
    "discipline": "mtb",
    "uid": "d3258e3b4cd45a6b",
    "distance_mi": 26.9,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Bootlegger",
@@ -176,7 +205,7 @@
    "discipline": "gravel",
    "uid": "f0fa19e43a2adce0",
    "distance_mi": 60.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Spartanburg Criterium",
@@ -205,7 +234,7 @@
    "discipline": "road",
    "uid": "5a8ee1ac9aef9e00",
    "distance_mi": 56.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah Mountain Bike Adventure Race",
@@ -234,7 +263,7 @@
    "discipline": "mtb",
    "uid": "996261671a499518",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Carolina Reaper Road Race",
@@ -263,7 +292,7 @@
    "discipline": "road",
    "uid": "6cb81637a4faee67",
    "distance_mi": 58.6,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "2027 Stump Jump",
@@ -292,7 +321,7 @@
    "discipline": "mtb",
    "uid": "c0f72f09aeb77016",
    "distance_mi": 63.7,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Jerdon Mountain Challenge",
@@ -321,7 +350,36 @@
    "discipline": "mtb",
    "uid": "c046fc6e12f110bd",
    "distance_mi": 21.0,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "ORAMM (Off-Road Assault on Mt. Mitchell)",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "all_day": true,
+   "url": "http://www.BikeReg.com/oramm",
+   "description": "Welcome to the Annual Off-Road Assault on Mt. Mitchell! We're very excited for another year of racing in the Old Fort, North Carolina area. Included With Registration Event Shirt (If registered by 5/31/27) Finisher Medal Sub 6-Hour Finish Ribbon Sub 8-Hour Finish Ribbon 8+ Hours - Finisher Ribbon ORAMM Belt Buckle Receive a belt buckle after you finish 3x, 5x, 10x, 15x. CLICK HERE for more information. Well-Marked Course 4 Aid Stations & 1 Water Station Post-Race Meal Post-Race Drinks From Hi-Wire Brewing Pending license approval Awards For Top 3 In Each Category Chip Timing Police Escorts EMT's stationed around the course Route https://ridewithgps.com/routes/56543924 Schedule Friday, June 11, 2027 4:00-6:00 PM Packet Pickup/Registration at Start/Finish Saturday, June 12, 2027 4:00-6:00 PM",
+   "venue": "24 Water St",
+   "city": "Old Fort",
+   "state": "NC",
+   "lat": 35.6275874,
+   "lng": -82.1806467,
+   "image": "/BR/VirtualImages/EventLogos/0ec0cb34-0526-4a73-86e8-a92a33c42a37.png",
+   "discipline_hint": "Mountain Bike",
+   "tags": [
+    "Mountain Bike"
+   ],
+   "source": "bikereg",
+   "source_name": "BikeReg",
+   "source_url": "https://www.bikereg.com/",
+   "trust": 60,
+   "bucket": "local",
+   "category": "race",
+   "category_basis": "rule",
+   "discipline": "mtb",
+   "uid": "5922885807289d7d",
+   "distance_mi": 21.0,
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Mars Hill Cycling Camp Road and Gravel Bike",
@@ -351,7 +409,7 @@
    "discipline": "gravel",
    "uid": "3897c58e7e5f8756",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Mars Hill Cycling Camp Mountain Bike 1",
@@ -381,7 +439,7 @@
    "discipline": "mtb",
    "uid": "c488335f568356e6",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Mars Hill Cycling Camp Mountain Bike 2",
@@ -411,7 +469,7 @@
    "discipline": "mtb",
    "uid": "c42c941805879632",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Gran Fondo Asheville, p/b Applewood Manor Foundation, a SENA Gran Fondo National Series event",
@@ -441,7 +499,7 @@
    "discipline": "road",
    "uid": "19cc3e2cb7f4ed33",
    "distance_mi": 0.3,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Mars Hill Cycling Camp Mountain Bike 3",
@@ -471,7 +529,7 @@
    "discipline": "mtb",
    "uid": "f4d3d0737e0d22cc",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "HARDford 50 and HARDERford 75",
@@ -500,7 +558,7 @@
    "discipline": "gravel",
    "uid": "fbb7b952544d9b16",
    "distance_mi": 36.6,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Boone Gran Fondo, a SENA Gran Fondo National Series event",
@@ -531,7 +589,7 @@
    "discipline": "road",
    "uid": "eaf10f6e0cd70f9a",
    "distance_mi": 64.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Old Fort Fifty",
@@ -561,7 +619,7 @@
    "discipline": "mtb",
    "uid": "574c90ce85701ccd",
    "distance_mi": 20.5,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah Enduro",
@@ -591,7 +649,7 @@
    "discipline": "mtb",
    "uid": "903f0caa2f7afb82",
    "distance_mi": 20.5,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Gravel Roll - The Holler in Walhalla",
@@ -621,7 +679,7 @@
    "discipline": "gravel",
    "uid": "578d116d110cb6d2",
    "distance_mi": 64.5,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah Monster-Cross Challenge",
@@ -651,7 +709,7 @@
    "discipline": "gravel",
    "uid": "b200a71231055f5c",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Downtown Asheville Racing Club (DARC)/Asheville Youth Cycling (AYC) 2027 Membership",
@@ -680,7 +738,7 @@
    "discipline": "other",
    "uid": "ed2195eb310bcece",
    "distance_mi": 0.3,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah 111",
@@ -710,7 +768,7 @@
    "discipline": "mtb",
    "uid": "89f207cdb8d61b7c",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "King and Queen of Pisgah Series",
@@ -740,7 +798,7 @@
    "discipline": "mtb",
    "uid": "4f29f83a8e735c16",
    "distance_mi": 24.8,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah 555",
@@ -770,7 +828,7 @@
    "discipline": "mtb",
    "uid": "47eb7281eda5fd79",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "2027 Gran Fondo Hincapie-Greenville",
@@ -800,7 +858,7 @@
    "discipline": "road",
    "uid": "283a9ed4782a297c",
    "distance_mi": 34.5,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "The Middle Fork Fondo 2027",
@@ -830,7 +888,7 @@
    "discipline": "road",
    "uid": "d2354fbdeb60f57a",
    "distance_mi": 14.9,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah DOUBLE DARE",
@@ -859,7 +917,7 @@
    "discipline": "mtb",
    "uid": "c6c5692214b88562",
    "distance_mi": 26.3,
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Pisgah 111 / 555",
