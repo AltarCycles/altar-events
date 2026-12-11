@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T00:05:43.170607+00:00",
- "count": 50,
+ "generated": "2026-12-11T02:38:51.361765+00:00",
+ "count": 51,
  "events": [
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -22,7 +22,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "92f3cbdb2d27a8c1",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "December Group Ride + Social",
@@ -67,7 +67,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "19924bb04c3cf569",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -89,7 +89,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "8e1132f7f2635654",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -111,7 +111,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "1d99450259f62df8",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -133,7 +133,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "437a2e385ac303cc",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -155,7 +155,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "50d885a6738a4e0d",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -177,7 +177,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "09b527919dd2eb86",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Bike Park Royale: Winter Enduro Series ROUND 1",
@@ -206,7 +206,7 @@
    "discipline": "mtb",
    "uid": "0f0a01e756b3d352",
    "distance_mi": 22.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -228,7 +228,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "79526bafc40a2ce3",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -250,7 +250,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "9a84952a3d5105e0",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -272,7 +272,28 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "0895498124c36453",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Galentine's Womens Work Day w/ Dirt Skrrts!",
+   "start": "2027-02-06T13:00:00",
+   "end": "2027-02-06T16:00:00",
+   "all_day": false,
+   "url": "https://www.pisgahareasorba.org/",
+   "description": "Grab your gal pals (or come make new ones!) and join Pisgah Area SORBA, Dirt Skrrts, and The Hub and Pisgah Tavern for a Galentine\u2019s Day trail work party! We\u2019ll spend a few hours giving some love to the trails before having a group hang at The Hub and Pisgah Tavern. The first round of drinks has been gratefully covered by The Hub! Our crew leaders will have all the tools, tips, and good vibes covered. 1:00 PM \u2013 Meet at Pink Beds for Trail Work 4:00 PM \u2013 Work day wraps up with a Galentine\u2019s Happy Hour back at The Hub and Pisgah Tavern Come for the trail love, stay for the cheers. Let\u2019s get a little dirty, do some good, and toast to strong friendships and great trails! What to Bring: Required: Long pants, boots that cover your ankles, gloves, water, snacks, hardhat (bike helmets DO NOT count",
+   "venue": "Pink Beds Picnic Area, Pisgah Forest, NC, USA",
+   "city": "Pisgah Forest",
+   "state": "NC",
+   "source": "pisgah-area-sorba",
+   "source_name": "Pisgah Area SORBA",
+   "source_url": "https://www.pisgahareasorba.org/",
+   "trust": 80,
+   "bucket": "local",
+   "category": "trail-work",
+   "category_basis": "rule",
+   "discipline": "mtb",
+   "uid": "c3867a6984d2f41c",
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -294,7 +315,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "d04c3ce611160206",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -316,7 +337,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "04f5d2d1523ef6de",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "CCNS Winter Training Camp Deposit Week 1 (Week 1: February 21\u201327)",
@@ -346,7 +367,7 @@
    "discipline": "other",
    "uid": "94f1fbe486a9f458",
    "distance_mi": 52.3,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Bike Park Royale: Winter Enduro Series ROUND 2",
@@ -375,7 +396,7 @@
    "discipline": "mtb",
    "uid": "8f9729f44dc60bb3",
    "distance_mi": 22.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "9:30am Bakery Ride B Group Start at Gravelo",
@@ -397,7 +418,7 @@
    "category_basis": "default",
    "discipline": "other",
    "uid": "46a6579da1847b4c",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "CCNS Winter Training Camp Deposit Week 2 (Feb 28th - Mar 6th)",
@@ -427,7 +448,7 @@
    "discipline": "other",
    "uid": "7bfe8cfcafdaeab5",
    "distance_mi": 53.5,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Smart Cycling Class",
@@ -473,7 +494,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "10e5e360fcddd515",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Gravity Carolinas ENDURO RD 1 - Kanuga",
@@ -502,7 +523,7 @@
    "discipline": "mtb",
    "uid": "bbc3b87e9ed80b6a",
    "distance_mi": 22.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pisgah Stage Race",
@@ -531,7 +552,7 @@
    "discipline": "mtb",
    "uid": "d3258e3b4cd45a6b",
    "distance_mi": 26.9,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Bootlegger",
@@ -561,7 +582,7 @@
    "discipline": "gravel",
    "uid": "f0fa19e43a2adce0",
    "distance_mi": 60.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "King and Queen of Pisgah Series",
@@ -591,7 +612,7 @@
    "discipline": "mtb",
    "uid": "4f29f83a8e735c16",
    "distance_mi": 24.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "RC and Moonpie Downhill Mile",
@@ -646,7 +667,7 @@
    "discipline": "road",
    "uid": "5a8ee1ac9aef9e00",
    "distance_mi": 56.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pisgah Mountain Bike Adventure Race",
@@ -675,7 +696,7 @@
    "discipline": "mtb",
    "uid": "996261671a499518",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Strive Not To Drive Week",
@@ -730,7 +751,7 @@
    "discipline": "road",
    "uid": "6cb81637a4faee67",
    "distance_mi": 58.6,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "2027 Stump Jump",
@@ -759,7 +780,7 @@
    "discipline": "mtb",
    "uid": "c0f72f09aeb77016",
    "distance_mi": 63.7,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Jerdon Mountain Challenge",
@@ -788,7 +809,7 @@
    "discipline": "mtb",
    "uid": "c046fc6e12f110bd",
    "distance_mi": 21.0,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "ORAMM (Off-Road Assault on Mt. Mitchell)",
@@ -817,7 +838,7 @@
    "discipline": "mtb",
    "uid": "5922885807289d7d",
    "distance_mi": 21.0,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mars Hill Cycling Camp Road and Gravel Bike",
@@ -847,7 +868,7 @@
    "discipline": "gravel",
    "uid": "3897c58e7e5f8756",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mars Hill Cycling Camp Mountain Bike 1",
@@ -877,7 +898,7 @@
    "discipline": "mtb",
    "uid": "c488335f568356e6",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mars Hill Cycling Camp Mountain Bike 2",
@@ -907,7 +928,7 @@
    "discipline": "mtb",
    "uid": "c42c941805879632",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Gran Fondo Asheville, p/b Applewood Manor Foundation, a SENA Gran Fondo National Series event",
@@ -937,7 +958,7 @@
    "discipline": "road",
    "uid": "19cc3e2cb7f4ed33",
    "distance_mi": 0.3,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mars Hill Cycling Camp Mountain Bike 3",
@@ -967,7 +988,7 @@
    "discipline": "mtb",
    "uid": "f4d3d0737e0d22cc",
    "distance_mi": 15.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "HARDford 50 and HARDERford 75",
@@ -996,7 +1017,7 @@
    "discipline": "gravel",
    "uid": "fbb7b952544d9b16",
    "distance_mi": 36.6,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Boone Gran Fondo, a SENA Gran Fondo National Series event",
@@ -1027,7 +1048,7 @@
    "discipline": "road",
    "uid": "eaf10f6e0cd70f9a",
    "distance_mi": 64.8,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Old Fort Fifty",
@@ -1057,7 +1078,7 @@
    "discipline": "mtb",
    "uid": "574c90ce85701ccd",
    "distance_mi": 20.5,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pisgah Enduro",
@@ -1087,7 +1108,7 @@
    "discipline": "mtb",
    "uid": "903f0caa2f7afb82",
    "distance_mi": 20.5,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Gravel Roll - The Holler in Walhalla",
@@ -1117,7 +1138,7 @@
    "discipline": "gravel",
    "uid": "578d116d110cb6d2",
    "distance_mi": 64.5,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pedal the Gap",
@@ -1142,7 +1163,7 @@
    "category_basis": "rule",
    "discipline": "other",
    "uid": "f7f07ff43f1fd500",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pisgah Monster-Cross Challenge",
@@ -1172,7 +1193,7 @@
    "discipline": "gravel",
    "uid": "b200a71231055f5c",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Downtown Asheville Racing Club (DARC)/Asheville Youth Cycling (AYC) 2027 Membership",
@@ -1201,7 +1222,7 @@
    "discipline": "other",
    "uid": "ed2195eb310bcece",
    "distance_mi": 0.3,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pisgah 111",
@@ -1231,7 +1252,7 @@
    "discipline": "mtb",
    "uid": "89f207cdb8d61b7c",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "also_listed_by": []
   },
   {
@@ -1262,7 +1283,7 @@
    "discipline": "mtb",
    "uid": "47eb7281eda5fd79",
    "distance_mi": 23.6,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "2027 Gran Fondo Hincapie-Greenville",
@@ -1292,7 +1313,7 @@
    "discipline": "road",
    "uid": "283a9ed4782a297c",
    "distance_mi": 34.5,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "The Middle Fork Fondo 2027",
@@ -1322,7 +1343,7 @@
    "discipline": "road",
    "uid": "d2354fbdeb60f57a",
    "distance_mi": 14.9,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Pisgah DOUBLE DARE",
@@ -1351,7 +1372,7 @@
    "discipline": "mtb",
    "uid": "c6c5692214b88562",
    "distance_mi": 26.3,
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   }
  ],
  "world": [],

@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Bent Creek NICA Dig Day
 DTSTART:20261212T130000
 DTEND:20261212T160000
-DTSTAMP:20261210T000543Z
+DTSTAMP:20261211T023851Z
 UID:19924bb04c3cf569@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! We're excited to 
@@ -29,10 +29,34 @@ LOCATION:Campground Connector
 URL:https://www.pisgahareasorba.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Galentine's Womens Work Day w/ Dirt Skrrts!
+DTSTART:20270206T130000
+DTEND:20270206T160000
+DTSTAMP:20261211T023851Z
+UID:c3867a6984d2f41c@altar.bike
+CATEGORIES:trail-work
+DESCRIPTION:Grab your gal pals (or come make new ones!) and join Pisgah Ar
+ ea SORBA\, Dirt Skrrts\, and The Hub and Pisgah Tavern for a Galentine’s
+  Day trail work party! We’ll spend a few hours giving some love to the t
+ rails before having a group hang at The Hub and Pisgah Tavern. The first r
+ ound of drinks has been gratefully covered by The Hub! Our crew leaders wi
+ ll have all the tools\, tips\, and good vibes covered. 1:00 PM – Meet at
+  Pink Beds for Trail Work 4:00 PM – Work day wraps up with a Galentine
+ ’s Happy Hour back at The Hub and Pisgah Tavern Come for the trail love
+ \, stay for the cheers. Let’s get a little dirty\, do some good\, and to
+ ast to strong friendships and great trails! What to Bring: Required: Long 
+ pants\, boots that cover your ankles\, gloves\, water\, snacks\, hardhat (
+ bike helmets DO NOT count\n\nMore: https://www.pisgahareasorba.org/\n\nSou
+ rce: Pisgah Area SORBA\n\nListed by Altar Cycles — altar.bike/calendar
+LOCATION:Pink Beds Picnic Area\, Pisgah Forest\, NC\, USA\, Pisgah Forest
+ \, NC
+URL:https://www.pisgahareasorba.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bent Creek work day with CMC!
 DTSTART:20270311T090000
 DTEND:20270311T120000
-DTSTAMP:20261210T000543Z
+DTSTAMP:20261211T023851Z
 UID:10e5e360fcddd515@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! Meeting location 
