@@ -1,27 +1,6 @@
 {
- "at": "2026-12-12T02:28:51.647211+00:00",
+ "at": "2026-12-13T01:11:03.981883+00:00",
  "events": [
-  {
-   "title": "Bent Creek NICA Dig Day",
-   "start": "2026-12-12T13:00:00",
-   "end": "2026-12-12T16:00:00",
-   "all_day": false,
-   "url": "https://www.pisgahareasorba.org/",
-   "description": "Join Pisgah Area SORBA for a Trail Work Day! We're excited to join forces with our local NICA Team, the Pisgah Rage, as we work together to maintain and improve the trails we all love. No experience is necessary\u2014our crew leaders will provide tools, guidance, and instruction. We\u2019ll meet at the Campground Connector and head out from there to work on the trails. What to Bring: Long pants, boots that cover your ankles, gloves, water, snacks, hardhat (bike helmets DO NOT count, but climbing helmets do), safety glasses. All hardhats, gloves and safety glasses can be provided if needed. All tools will be provided Date: Saturday, December 12th Time: 1pm - 4pm Meeting Location: Campground Connector in Bent Creek Trail: Little Hickory Top",
-   "venue": "Campground Connector",
-   "city": "",
-   "state": "",
-   "source": "pisgah-area-sorba",
-   "source_name": "Pisgah Area SORBA",
-   "source_url": "https://www.pisgahareasorba.org/",
-   "trust": 80,
-   "bucket": "local",
-   "category": "trail-work",
-   "category_basis": "rule",
-   "discipline": "mtb",
-   "uid": "19924bb04c3cf569",
-   "last_seen": "2026-12-12"
-  },
   {
    "title": "Galentine's Womens Work Day w/ Dirt Skrrts!",
    "start": "2027-02-06T13:00:00",
@@ -41,7 +20,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "c3867a6984d2f41c",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Bent Creek work day with CMC!",
@@ -62,7 +41,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "10e5e360fcddd515",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   }
  ]
 }

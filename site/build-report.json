@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T02:29:36.108416+00:00",
- "total": 51,
+ "generated": "2026-12-13T01:11:38.140028+00:00",
+ "total": 49,
  "world": 0,
  "needs_attention": [
   "asheville-on-bikes",
@@ -17,7 +17,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 2,
-   "cache_age_days": 51,
+   "cache_age_days": 52,
    "optional": false,
    "off_season": false
   },
@@ -27,7 +27,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 51,
+   "cache_age_days": 52,
    "optional": true,
    "off_season": false
   },
@@ -47,17 +47,17 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 51,
+   "cache_age_days": 52,
    "optional": false,
    "off_season": false
   },
   "blue-ridge-dirt-skrrts": {
-   "status": "cached",
+   "status": "failed",
    "errors": [
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
-   "cached_events": 1,
-   "cache_age_days": 51,
+   "cached_events": 0,
+   "cache_age_days": 52,
    "optional": false,
    "off_season": false
   },
@@ -67,7 +67,7 @@
    "fetched": 182,
    "kept": 12,
    "held": 0,
-   "at": "2026-12-12T02:28:42.525236+00:00"
+   "at": "2026-12-13T01:10:57.324843+00:00"
   },
   "velosports-ring-of-fire": {
    "status": "failed",
@@ -75,7 +75,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 51,
+   "cache_age_days": 52,
    "optional": true,
    "off_season": false
   },
@@ -92,10 +92,10 @@
   "pisgah-area-sorba": {
    "status": "ok",
    "adapter": "volunteerhub",
-   "fetched": 4,
-   "kept": 3,
+   "fetched": 3,
+   "kept": 2,
    "held": 0,
-   "at": "2026-12-12T02:28:51.647421+00:00"
+   "at": "2026-12-13T01:11:03.982063+00:00"
   },
   "g5-trail-collective": {
    "status": "failed",
@@ -104,7 +104,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 51,
+   "cache_age_days": 52,
    "optional": false,
    "off_season": false
   },
@@ -115,7 +115,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 112,
+   "cache_age_days": 113,
    "optional": false,
    "off_season": false
   },
@@ -125,7 +125,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": false,
    "off_season": false
   },
@@ -143,17 +143,17 @@
    "status": "ok",
    "adapter": "bikereg",
    "fetched": 38,
-   "kept": 32,
-   "held": 1,
-   "at": "2026-12-12T02:29:10.055991+00:00"
+   "kept": 31,
+   "held": 0,
+   "at": "2026-12-13T01:11:19.770352+00:00"
   },
   "runsignup": {
    "status": "ok",
    "adapter": "runsignup",
    "fetched": 250,
    "kept": 2,
-   "held": 1,
-   "at": "2026-12-12T02:29:12.414420+00:00"
+   "held": 0,
+   "at": "2026-12-13T01:11:21.882853+00:00"
   },
   "uci": {
    "status": "failed",
@@ -161,7 +161,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 77,
+   "cache_age_days": 78,
    "optional": true,
    "off_season": false
   },
@@ -171,7 +171,7 @@
    "fetched": 500,
    "kept": 0,
    "held": 0,
-   "at": "2026-12-12T02:29:35.755268+00:00"
+   "at": "2026-12-13T01:11:37.851823+00:00"
   }
  }
 }

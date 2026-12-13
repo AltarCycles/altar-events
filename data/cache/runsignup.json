@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:29:12.414209+00:00",
+ "at": "2026-12-13T01:11:21.882643+00:00",
  "events": [
   {
    "title": "Pedal the Gap",
@@ -24,7 +24,7 @@
    "category_basis": "rule",
    "discipline": "other",
    "uid": "f7f07ff43f1fd500",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "RC and Moonpie Downhill Mile",
@@ -49,8 +49,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "0b778e14039445a9",
-   "last_seen": "2026-12-06",
-   "held_since": "2026-12-06"
+   "last_seen": "2026-12-13"
   }
  ]
 }
