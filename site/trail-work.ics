@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Galentine's Womens Work Day w/ Dirt Skrrts!
 DTSTART:20270206T130000
 DTEND:20270206T160000
-DTSTAMP:20261214T005457Z
+DTSTAMP:20261215T063921Z
 UID:c3867a6984d2f41c@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Grab your gal pals (or come make new ones!) and join Pisgah Ar
@@ -31,10 +31,29 @@ LOCATION:Pink Beds Picnic Area\, Pisgah Forest\, NC\, USA\, Pisgah Forest
 URL:https://www.pisgahareasorba.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Volunteer Appreciation Party!
+DTSTART:20270211T173000
+DTEND:20270211T193000
+DTSTAMP:20261215T063921Z
+UID:5db4a2820b62cfde@altar.bike
+CATEGORIES:trail-work
+DESCRIPTION:Get ready to celebrate a year of incredible dedication! RSVP I
+ S REQUIRED! Join us for the Annual PAS Volunteer Appreciation Party on Thu
+ rsday\, February 11\, 2027\, from 5:30-7:30 PM \, as we honor all the amaz
+ ing work you accomplished in 2026. This special evening is hosted at New B
+ elgium Brewing and will feature delicious food\, complimentary drinks\, ou
+ r annual trail awards\, and more. It's our way of saying a massive "thank 
+ you" for your invaluable contribution to our community. Don't miss out on 
+ the fun\,\n\nMore: https://www.pisgahareasorba.org/\n\nSource: Pisgah Area
+  SORBA\n\nListed by Altar Cycles — altar.bike/calendar
+LOCATION:21 Craven St\, Asheville\, NC 28806\, USA\, Asheville\, NC
+URL:https://www.pisgahareasorba.org/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bent Creek work day with CMC!
 DTSTART:20270311T090000
 DTEND:20270311T120000
-DTSTAMP:20261214T005457Z
+DTSTAMP:20261215T063921Z
 UID:10e5e360fcddd515@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! Meeting location 

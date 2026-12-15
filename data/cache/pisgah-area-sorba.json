@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T00:54:19.354700+00:00",
+ "at": "2026-12-15T06:38:46.999911+00:00",
  "events": [
   {
    "title": "Galentine's Womens Work Day w/ Dirt Skrrts!",
@@ -20,7 +20,28 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "c3867a6984d2f41c",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Volunteer Appreciation Party!",
+   "start": "2027-02-11T17:30:00",
+   "end": "2027-02-11T19:30:00",
+   "all_day": false,
+   "url": "https://www.pisgahareasorba.org/",
+   "description": "Get ready to celebrate a year of incredible dedication! RSVP IS REQUIRED! Join us for the Annual PAS Volunteer Appreciation Party on Thursday, February 11, 2027, from 5:30-7:30 PM , as we honor all the amazing work you accomplished in 2026. This special evening is hosted at New Belgium Brewing and will feature delicious food, complimentary drinks, our annual trail awards, and more. It's our way of saying a massive \"thank you\" for your invaluable contribution to our community. Don't miss out on the fun,",
+   "venue": "21 Craven St, Asheville, NC 28806, USA",
+   "city": "Asheville",
+   "state": "NC",
+   "source": "pisgah-area-sorba",
+   "source_name": "Pisgah Area SORBA",
+   "source_url": "https://www.pisgahareasorba.org/",
+   "trust": 80,
+   "bucket": "local",
+   "category": "trail-work",
+   "category_basis": "rule",
+   "discipline": "other",
+   "uid": "5db4a2820b62cfde",
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Bent Creek work day with CMC!",
@@ -41,7 +62,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "10e5e360fcddd515",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   }
  ]
 }
