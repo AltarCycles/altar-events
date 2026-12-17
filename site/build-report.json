@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T19:28:40.025703+00:00",
- "total": 53,
+ "generated": "2026-12-17T15:50:03.124264+00:00",
+ "total": 54,
  "world": 0,
  "needs_attention": [
   "asheville-on-bikes",
@@ -17,7 +17,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 2,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": false,
    "off_season": false
   },
@@ -27,7 +27,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": true,
    "off_season": false
   },
@@ -47,7 +47,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": false,
    "off_season": false
   },
@@ -57,7 +57,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": false,
    "off_season": false
   },
@@ -67,7 +67,7 @@
    "fetched": 182,
    "kept": 12,
    "held": 0,
-   "at": "2026-12-16T19:27:48.466216+00:00"
+   "at": "2026-12-17T15:49:07.928618+00:00"
   },
   "velosports-ring-of-fire": {
    "status": "failed",
@@ -75,7 +75,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": true,
    "off_season": false
   },
@@ -95,7 +95,7 @@
    "fetched": 4,
    "kept": 3,
    "held": 0,
-   "at": "2026-12-16T19:27:56.655141+00:00"
+   "at": "2026-12-17T15:49:15.474228+00:00"
   },
   "g5-trail-collective": {
    "status": "failed",
@@ -104,7 +104,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 56,
+   "cache_age_days": 57,
    "optional": false,
    "off_season": false
   },
@@ -115,7 +115,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 117,
+   "cache_age_days": 118,
    "optional": false,
    "off_season": false
   },
@@ -125,7 +125,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 61,
+   "cache_age_days": 62,
    "optional": false,
    "off_season": false
   },
@@ -142,10 +142,10 @@
   "bikereg": {
    "status": "ok",
    "adapter": "bikereg",
-   "fetched": 41,
-   "kept": 34,
+   "fetched": 42,
+   "kept": 35,
    "held": 0,
-   "at": "2026-12-16T19:28:20.574284+00:00"
+   "at": "2026-12-17T15:49:35.849318+00:00"
   },
   "runsignup": {
    "status": "ok",
@@ -153,7 +153,7 @@
    "fetched": 250,
    "kept": 2,
    "held": 1,
-   "at": "2026-12-16T19:28:23.865633+00:00"
+   "at": "2026-12-17T15:49:37.893072+00:00"
   },
   "uci": {
    "status": "failed",
@@ -161,7 +161,7 @@
     "llm: https://api.anthropic.com/v1/messages: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages"
    ],
    "cached_events": 0,
-   "cache_age_days": 82,
+   "cache_age_days": 83,
    "optional": true,
    "off_season": false
   },
@@ -171,7 +171,7 @@
    "fetched": 500,
    "kept": 0,
    "held": 0,
-   "at": "2026-12-16T19:28:39.584658+00:00"
+   "at": "2026-12-17T15:50:02.736455+00:00"
   }
  }
 }
