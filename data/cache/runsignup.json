@@ -1,6 +1,31 @@
 {
- "at": "2026-12-20T15:15:46.207491+00:00",
+ "at": "2026-12-21T18:58:03.072775+00:00",
  "events": [
+  {
+   "title": "Lakeside Fall Fondo",
+   "start": "2027-10-16T00:00:00",
+   "end": "2027-10-16T00:00:00",
+   "all_day": false,
+   "url": "https://runsignup.com/Race/TN/JeffersonCity/LakesideFallFondo",
+   "description": "Race Day Events introduces its latest Fall ride, the Lakeside Fall Fondo in Jefferson County. Starting in downtown Jeff City, the LSFF follows in the footsteps of Barley's Fall Classic, Foothills Fondo, Baker Creek Fall Fondo, & Lick Skillet Scramble in the quest for the perfect road ride to cap off the ride season. LSFF routes, still under construction, will include 20, 30, 42, 62, 80, and CENTURY options. These routes are a combination of Lick Skillet and Ride the Plains roads, along with a few new surprises. Route maps coming soon! The usual rest stop locations (six for the century) will provide support, as well as Race Day Events' experienced SAG crew consisting of multiple support vehicles and lead motorcycle. Hosted by Jefferson County Tourism, swag includes ride logo shirt, the cove",
+   "venue": "711 E. Main St",
+   "city": "Jefferson City",
+   "state": "TN",
+   "lat": null,
+   "lng": null,
+   "image": null,
+   "pre_geofenced": true,
+   "source": "runsignup",
+   "source_name": "RunSignup",
+   "source_url": "https://runsignup.com/",
+   "trust": 60,
+   "bucket": "local",
+   "category": "race",
+   "category_basis": "rule",
+   "discipline": "road",
+   "uid": "01f97d1f06136bf5",
+   "last_seen": "2026-12-21"
+  },
   {
    "title": "Pedal the Gap",
    "start": "2027-08-21T00:00:00",
@@ -24,7 +49,8 @@
    "category_basis": "rule",
    "discipline": "other",
    "uid": "f7f07ff43f1fd500",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-20",
+   "held_since": "2026-12-20"
   },
   {
    "title": "RC and Moonpie Downhill Mile",

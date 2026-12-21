@@ -8,29 +8,9 @@ X-WR-CALNAME:WNC Cycling — by Altar Cycles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:DARC December 20 Gravel Social Ride
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261220T151610Z
-UID:09b84467f17b9da1@altar.bike
-CATEGORIES:group-ride
-DESCRIPTION:Meet at the Flat Iron Sculpture in Downtown Asheville (just li
- ke the old days). Just a short\, 2 gravel section (up Patton and down Vanc
- e)\, social ride and we'll finish at Burial Beer. The ride will consist of
-  12.3 miles and 1\,365 feet of climbing. Friendly paced (some people have 
- said that it is not "social paced"). We will stop to regroup as necessary.
-  See the route here https://ridewithgps.com/routes/58103195 AYC/DARC is a 
- USA Cycling bronze level SafeSport certified club.\n\nMore: http://www.Bik
- eReg.com/ayc-darc-december-20-gravel-social-ride\n\nSource: BikeReg\n\nLis
- ted by Altar Cycles — altar.bike/calendar
-GEO:35.595175;-82.5548487
-LOCATION:6 Battery Park Ave\, Asheville\, NC
-URL:http://www.BikeReg.com/ayc-darc-december-20-gravel-social-ride
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20261226
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:1d99450259f62df8@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -43,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270102
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:437a2e385ac303cc@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -56,7 +36,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270109
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:50d885a6738a4e0d@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -69,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270116
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:09b527919dd2eb86@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -83,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:Bike Park Royale: Winter Enduro Series ROUND 1
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:0f0a01e756b3d352@altar.bike
 CATEGORIES:race
 DESCRIPTION:EVENT OVERVIEW The Kanuga Bike Park Royale is a three-round wi
@@ -106,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270123
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:79526bafc40a2ce3@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -119,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270130
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:9a84952a3d5105e0@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -132,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270206
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:0895498124c36453@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -146,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:Galentine's Womens Work Day w/ Dirt Skrrts!
 DTSTART:20270206T130000
 DTEND:20270206T160000
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:c3867a6984d2f41c@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Grab your gal pals (or come make new ones!) and join Pisgah Ar
@@ -170,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Volunteer Appreciation Party!
 DTSTART:20270211T173000
 DTEND:20270211T193000
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:5db4a2820b62cfde@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Get ready to celebrate a year of incredible dedication! RSVP I
@@ -188,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270213
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:d04c3ce611160206@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -201,7 +181,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270220
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:04f5d2d1523ef6de@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -216,7 +196,7 @@ SUMMARY:CCNS Winter Training Camp Deposit Week 1 (Week 1: February 21–27
  )
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:94f1fbe486a9f458@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Click here for more info\n\nMore: http://www.BikeReg.com/ccns-
@@ -230,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Bike Park Royale: Winter Enduro Series ROUND 2
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:8f9729f44dc60bb3@altar.bike
 CATEGORIES:race
 DESCRIPTION:EVENT OVERVIEW The Kanuga Bike Park Royale is a three-round wi
@@ -253,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270227
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:46a6579da1847b4c@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -267,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:CCNS Winter Training Camp Deposit Week 2 (Feb 28th - Mar 6th)
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:7bfe8cfcafdaeab5@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Click here for more info\n\nMore: http://www.BikeReg.com/ccns-
@@ -280,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Smart Cycling Class (date TBA)
 DTSTART;VALUE=DATE:20270301
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:3d04c78472303ea6@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Date not yet announced. Asheville on Bikes lists this as a Mar
@@ -293,7 +273,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270306
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:126868af9562f29a@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -307,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:Bent Creek work day with CMC!
 DTSTART:20270311T090000
 DTEND:20270311T120000
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:10e5e360fcddd515@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! Meeting location 
@@ -325,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9:30am Bakery Ride B Group Start at Gravelo
 DTSTART;VALUE=DATE:20270313
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:a77b4582507eb890@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:More info: https://www.gravelo-workshop.com/bakery-ride\n\nMor
@@ -339,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:Gravity Carolinas ENDURO RD 1 - Kanuga
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:bbc3b87e9ed80b6a@altar.bike
 CATEGORIES:race
 DESCRIPTION:Please head to gravitycarolinas.com for all event info.\n\nMor
@@ -353,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Stage Race
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:d3258e3b4cd45a6b@altar.bike
 CATEGORIES:race
 DESCRIPTION:Pisgah Stage Race is now running as a Three-Day Race. It's not
@@ -377,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:Bootlegger
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270417
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:f0fa19e43a2adce0@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Bootlegger 85 is gravel racing at its finest\, deep in the
@@ -400,7 +380,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:King and Queen of Pisgah Series
 DTSTART;VALUE=DATE:20270417
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:4f29f83a8e735c16@altar.bike
 CATEGORIES:race
 DESCRIPTION:Runs 17 Apr 2027 to 2 Oct 2027. One pass. Six races. One crown
@@ -425,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:RC and Moonpie Downhill Mile
 DTSTART:20270417T000000
 DTEND:20270417T000000
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:0b778e14039445a9@altar.bike
 CATEGORIES:race
 DESCRIPTION:Clemson\, SC RC & MoonPie Presidential Downhill Mile 1 MILE On
@@ -449,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:Spartanburg Criterium
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270430
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:5a8ee1ac9aef9e00@altar.bike
 CATEGORIES:race
 DESCRIPTION:REGISTER TO BE A USA CRITS D1 TEAM - Register on BikeReg SPART
@@ -473,7 +453,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Mountain Bike Adventure Race
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270501
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:996261671a499518@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Pisgah Mountain Bike Adventure Race. The ORIGINAL single s
@@ -497,7 +477,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Strive Not To Drive Week (date TBA)
 DTSTART;VALUE=DATE:20270501
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:26dba6bf08e3e357@altar.bike
 CATEGORIES:group-ride
 DESCRIPTION:Date not yet announced. Asheville on Bikes lists this as a May
@@ -512,7 +492,7 @@ BEGIN:VEVENT
 SUMMARY:Carolina Reaper Road Race
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270515
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:6cb81637a4faee67@altar.bike
 CATEGORIES:race
 DESCRIPTION:Please visit www.reaperroadrace.com for more information.\n\nM
@@ -526,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Stump Jump
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270516
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:c0f72f09aeb77016@altar.bike
 CATEGORIES:race
 DESCRIPTION:More: http://www.BikeReg.com/stump-jump\n\nSource: BikeReg\n\n
@@ -539,7 +519,7 @@ BEGIN:VEVENT
 SUMMARY:Jerdon Mountain Challenge
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:c046fc6e12f110bd@altar.bike
 CATEGORIES:race
 DESCRIPTION:Welcome to our Annual Jerdon Mountain Challenge! We're very ex
@@ -563,7 +543,7 @@ BEGIN:VEVENT
 SUMMARY:ORAMM (Off-Road Assault on Mt. Mitchell)
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270613
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:5922885807289d7d@altar.bike
 CATEGORIES:race
 DESCRIPTION:Welcome to the Annual Off-Road Assault on Mt. Mitchell! We're 
@@ -587,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:Mars Hill Cycling Camp Road and Gravel Bike
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270619
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:3897c58e7e5f8756@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Registration Process: Please Read! 1: Make sure your 2027 USAC
@@ -611,7 +591,7 @@ BEGIN:VEVENT
 SUMMARY:Mars Hill Cycling Camp Mountain Bike 1
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270626
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:c488335f568356e6@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Registration Process: Please Read! 1: Make sure your 2027 USAC
@@ -635,7 +615,7 @@ BEGIN:VEVENT
 SUMMARY:Mars Hill Cycling Camp Mountain Bike 2
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270703
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:c42c941805879632@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Registration Process: Please Read! 1: Make sure your 2027 USAC
@@ -660,7 +640,7 @@ SUMMARY:Gran Fondo Asheville\, p/b Applewood Manor Foundation\, a SENA Gra
  n Fondo National Series event
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270718
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:19cc3e2cb7f4ed33@altar.bike
 CATEGORIES:race
 DESCRIPTION:THIS REGISTRATION IS FOR 2027 THESE DETAILS ARE FOR 2026 EVENT
@@ -684,7 +664,7 @@ BEGIN:VEVENT
 SUMMARY:Mars Hill Cycling Camp Mountain Bike 3
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270724
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:f4d3d0737e0d22cc@altar.bike
 CATEGORIES:clinic
 DESCRIPTION:Registration Process: Please Read! 1: Make sure your 2027 USAC
@@ -708,7 +688,7 @@ BEGIN:VEVENT
 SUMMARY:Sasquatch Scrambler & Woods Mountain
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270724
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:75c214a8e3816f4a@altar.bike
 CATEGORIES:race
 DESCRIPTION:Welcome to the 7th Annual Sasquatch Scrambler and Woods Mounta
@@ -732,7 +712,7 @@ BEGIN:VEVENT
 SUMMARY:HARDford 50 and HARDERford 75
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270801
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:fbb7b952544d9b16@altar.bike
 CATEGORIES:race
 DESCRIPTION:Riders have two course options: The HARDford 50 and the HARDER
@@ -756,7 +736,7 @@ BEGIN:VEVENT
 SUMMARY:Boone Gran Fondo\, a SENA Gran Fondo National Series event
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270808
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:eaf10f6e0cd70f9a@altar.bike
 CATEGORIES:race
 DESCRIPTION:THIS REGISTRATION IS FOR THE 2027 EVENT DETAILS BELOW SUBJECT 
@@ -780,7 +760,7 @@ BEGIN:VEVENT
 SUMMARY:Old Fort Fifty
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270814
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:574c90ce85701ccd@altar.bike
 CATEGORIES:race
 DESCRIPTION:Race all day. Camp all weekend. Bring the whole family. The Ol
@@ -804,7 +784,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Enduro
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270815
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:903f0caa2f7afb82@altar.bike
 CATEGORIES:race
 DESCRIPTION:Fast! Fast! Fast! Rocky\, rooty and technical. Bring your big 
@@ -828,7 +808,7 @@ BEGIN:VEVENT
 SUMMARY:Gravel Roll - The Holler in Walhalla
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270821
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:578d116d110cb6d2@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Gravel Roll is Hollerin' for more in Walhalla in 2027! Gua
@@ -852,7 +832,7 @@ BEGIN:VEVENT
 SUMMARY:Pedal the Gap
 DTSTART:20270821T000000
 DTEND:20270821T000000
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:f7f07ff43f1fd500@altar.bike
 CATEGORIES:race
 DESCRIPTION:Pedal the Gap is a second year cycling event\, with the stagin
@@ -875,7 +855,7 @@ BEGIN:VEVENT
 SUMMARY:Dirt Diggler Gravel Grinder
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270904
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:f5bf23abd9269725@altar.bike
 CATEGORIES:race
 DESCRIPTION:NC Gravel Series We're excited to bring these races together f
@@ -899,7 +879,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah Monster-Cross Challenge
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270911
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:b200a71231055f5c@altar.bike
 CATEGORIES:race
 DESCRIPTION:Tremendous climbs\, white-knuckle descents and roads you’ve 
@@ -920,11 +900,35 @@ LOCATION:1284 Pisgah Hwy\, Pisgah Forest\, NC
 URL:http://www.BikeReg.com/pisgah-monster-cross-challenge-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wilson Creek Gravel Grinder
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270925
+DTSTAMP:20261221T185850Z
+UID:c38c29d469c074d6@altar.bike
+CATEGORIES:race
+DESCRIPTION:NC Gravel Series We're excited to bring these races together f
+ or a 5-race points series with our sister company\, Trans-Sylvania Product
+ ions. Other Races February 28\, 2027 - Uwharrie Forest Gravel Grinder www.
+ bikereg.com/ufgg March 27\, 2027 - Holly Shelter Gravel Grinder www.bikere
+ g.com/hsgg September 4\, 2027 - Dirt Diggler Gravel Grinder www.bikereg.co
+ m/ddgg November 6\, 2027 - Looking Glass Gravel Grinder www.bikereg.com/lg
+ gg For more series information\, go to www.blueridgeadventures.net/ncgs Ro
+ utes Long Course: https://ridewithgps.com/routes/54203365 Short Course: ht
+ tps://ridewithgps.com/routes/58158950 *The maps above show dirt/gravel roa
+ ds in RED \, paved roads in BLACK\, single and doubletrack in BLUE ** Ther
+ e is a chance that Roseboro Gragg Road (Long course miles 22.7-26.3) could
+  be cl\n\nMore: http://www.BikeReg.com/wcgg\n\nSource: BikeReg\n\nListed b
+ y Altar Cycles — altar.bike/calendar
+GEO:35.9236708;-81.6743819
+LOCATION:5435 Adako Road\, Lenoir\, NC
+URL:http://www.BikeReg.com/wcgg
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Downtown Asheville Racing Club (DARC)/Asheville Youth Cycling (AYC
  ) 2027 Membership
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20270930
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:ed2195eb310bcece@altar.bike
 CATEGORIES:youth
 DESCRIPTION:Membership forms must be filled out and dues must be paid each
@@ -949,7 +953,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah 111
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271002
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:89f207cdb8d61b7c@altar.bike
 CATEGORIES:race
 DESCRIPTION:Turn the volume up to 111. Since 2012\, the Pisgah 111 has bee
@@ -973,7 +977,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah 555
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271002
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:47eb7281eda5fd79@altar.bike
 CATEGORIES:race
 DESCRIPTION:Pisgah's greatest hits. Ride it or run it. The Pisgah 555 is t
@@ -997,7 +1001,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Gran Fondo Hincapie-Greenville
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271016
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:283a9ed4782a297c@altar.bike
 CATEGORIES:race
 DESCRIPTION:Not sure which distance is right for you? Visit our website to
@@ -1010,10 +1014,34 @@ LOCATION:10 Road of Vines\, Travelers Rest\, SC
 URL:http://www.BikeReg.com/gran-fondo-hincapie-greenville-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lakeside Fall Fondo
+DTSTART:20271016T000000
+DTEND:20271016T000000
+DTSTAMP:20261221T185850Z
+UID:01f97d1f06136bf5@altar.bike
+CATEGORIES:race
+DESCRIPTION:Race Day Events introduces its latest Fall ride\, the Lakeside
+  Fall Fondo in Jefferson County. Starting in downtown Jeff City\, the LSFF
+  follows in the footsteps of Barley's Fall Classic\, Foothills Fondo\, Bak
+ er Creek Fall Fondo\, & Lick Skillet Scramble in the quest for the perfect
+  road ride to cap off the ride season. LSFF routes\, still under construct
+ ion\, will include 20\, 30\, 42\, 62\, 80\, and CENTURY options. These rou
+ tes are a combination of Lick Skillet and Ride the Plains roads\, along wi
+ th a few new surprises. Route maps coming soon! The usual rest stop locati
+ ons (six for the century) will provide support\, as well as Race Day Event
+ s' experienced SAG crew consisting of multiple support vehicles and lead m
+ otorcycle. Hosted by Jefferson County Tourism\, swag includes ride logo sh
+ irt\, the cove\n\nMore: https://runsignup.com/Race/TN/JeffersonCity/Lakesi
+ deFallFondo\n\nSource: RunSignup\n\nListed by Altar Cycles — altar.bike/
+ calendar
+LOCATION:711 E. Main St\, Jefferson City\, TN
+URL:https://runsignup.com/Race/TN/JeffersonCity/LakesideFallFondo
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Middle Fork Fondo 2027
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271030
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:d2354fbdeb60f57a@altar.bike
 CATEGORIES:race
 DESCRIPTION:The Middle Fork Fondo 2027 benefits Bikes 4 Kids NC\, supporti
@@ -1034,10 +1062,34 @@ LOCATION:336 Banner Farm Rd\, Mills River\, NC
 URL:http://www.BikeReg.com/the-middle-fork-fondo
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Looking Glass Gravel Grinder
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271106
+DTSTAMP:20261221T185850Z
+UID:f8bd718d6fb5a917@altar.bike
+CATEGORIES:race
+DESCRIPTION:NC Gravel Series We're excited to bring these races together f
+ or a 5-race points series with our sister company\, Trans-Sylvania Product
+ ions. Other Races February 28\, 2027 - Uwharrie Forest Gravel Grinder www.
+ bikereg.com/ufgg March 27\, 2027 - Holly Shelter Gravel Grinder www.bikere
+ g.com/hsgg September 4\, 2027 - Dirt Diggler Gravel Grinder www.bikereg.co
+ m/ddgg September 25\, 2027 - Wilson Creek Gravel Grinder www.bikereg.com/w
+ cgg For more series information\, go to www.blueridgeadventures.net/ncgs R
+ outes Long Course: https://ridewithgps.com/routes/56638248 Short Course: h
+ ttps://ridewithgps.com/routes/58149559 *The maps above shows dirt/gravel r
+ oads in RED \, paved roads in BLACK\, single and doubletrack in BLUE ** Th
+ ere is a chance that Headwater Road (475B) could be closed on race day due
+  to pl\n\nMore: http://www.BikeReg.com/lggg\n\nSource: BikeReg\n\nListed b
+ y Altar Cycles — altar.bike/calendar
+GEO:35.2841740011062;-82.7256792895788
+LOCATION:1600 Pisgah Dr\, Brevard\, NC
+URL:http://www.BikeReg.com/lggg
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Couch Potato
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271107
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:ab40a71533f3ed35@altar.bike
 CATEGORIES:race
 DESCRIPTION:Welcome to the 15th Annual Couch Potato race! We're very excit
@@ -1061,7 +1113,7 @@ BEGIN:VEVENT
 SUMMARY:Pisgah DOUBLE DARE
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
-DTSTAMP:20261220T151610Z
+DTSTAMP:20261221T185850Z
 UID:c6c5692214b88562@altar.bike
 CATEGORIES:race
 DESCRIPTION:2027 DATE AND VENUE TBD. The date\, base camp and registration
