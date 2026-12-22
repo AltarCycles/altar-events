@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Galentine's Womens Work Day w/ Dirt Skrrts!
 DTSTART:20270206T130000
 DTEND:20270206T160000
-DTSTAMP:20261221T185850Z
+DTSTAMP:20261222T164714Z
 UID:c3867a6984d2f41c@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Grab your gal pals (or come make new ones!) and join Pisgah Ar
@@ -34,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:Volunteer Appreciation Party!
 DTSTART:20270211T173000
 DTEND:20270211T193000
-DTSTAMP:20261221T185850Z
+DTSTAMP:20261222T164714Z
 UID:5db4a2820b62cfde@altar.bike
 CATEGORIES:trail-work
 DESCRIPTION:Get ready to celebrate a year of incredible dedication! RSVP I
@@ -53,19 +53,22 @@ BEGIN:VEVENT
 SUMMARY:Bent Creek work day with CMC!
 DTSTART:20270311T090000
 DTEND:20270311T120000
-DTSTAMP:20261221T185850Z
+DTSTAMP:20261222T164714Z
 UID:10e5e360fcddd515@altar.bike
 CATEGORIES:trail-work
-DESCRIPTION:Join Pisgah Area SORBA for a Trail Work Day! Meeting location 
- and trail will be shared as the date approaches Come lend a hand as we wor
- k together to maintain and improve the trails we all love. No experience i
- s necessary—our crew leaders will provide tools\, guidance\, and instruc
- tion. What to Bring: Required: Long pants\, boots that cover your ankles\,
-  safety glasses\, gloves\, hardhat (bike helmets DO NOT count\, but climbi
- ng helmets do)\, snacks/lunch and water. Note: Hardhats\, gloves and safet
- y glasses can be provided if needed. All tools will be provided\n\nMore: h
- ttps://www.pisgahareasorba.org/\n\nSource: Pisgah Area SORBA\n\nListed by 
- Altar Cycles — altar.bike/calendar
+DESCRIPTION:Join Carolina Mountain Club and Pisgah Area SORBA for a collab
+ orative workday in Bent Creek! Trail: Sleepy Gap Meeting Location: Sleepy 
+ Gap Viewpoint parking lot (off the parkway) Meeting time: 9:00am Come lend
+  a hand as we work together to maintain and improve the trails we all love
+ . No experience is necessary—our crew leaders will provide tools\, guida
+ nce\, and instruction. What to Bring: Required: Long pants\, boots that co
+ ver your ankles\, safety glasses\, gloves\, hardhat (bike helmets DO NOT c
+ ount\, but climbing helmets do)\, snacks/lunch and water. Note: Hardhats\,
+  gloves and safety glasses can be provided if needed. All tools will be pr
+ ovided\n\nMore: https://www.pisgahareasorba.org/\n\nSource: Pisgah Area SO
+ RBA\n\nListed by Altar Cycles — altar.bike/calendar
+LOCATION:Sleepy Gap View point\, Blue Ridge Pkwy\, Arden\, NC\, USA\, Arde
+ n\, NC
 URL:https://www.pisgahareasorba.org/
 END:VEVENT
 END:VCALENDAR

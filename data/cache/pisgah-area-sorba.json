@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T18:57:42.399522+00:00",
+ "at": "2026-12-22T16:46:29.708882+00:00",
  "events": [
   {
    "title": "Galentine's Womens Work Day w/ Dirt Skrrts!",
@@ -20,7 +20,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "c3867a6984d2f41c",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "title": "Volunteer Appreciation Party!",
@@ -41,7 +41,7 @@
    "category_basis": "rule",
    "discipline": "other",
    "uid": "5db4a2820b62cfde",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "title": "Bent Creek work day with CMC!",
@@ -49,10 +49,10 @@
    "end": "2027-03-11T12:00:00",
    "all_day": false,
    "url": "https://www.pisgahareasorba.org/",
-   "description": "Join Pisgah Area SORBA for a Trail Work Day! Meeting location and trail will be shared as the date approaches Come lend a hand as we work together to maintain and improve the trails we all love. No experience is necessary\u2014our crew leaders will provide tools, guidance, and instruction. What to Bring: Required: Long pants, boots that cover your ankles, safety glasses, gloves, hardhat (bike helmets DO NOT count, but climbing helmets do), snacks/lunch and water. Note: Hardhats, gloves and safety glasses can be provided if needed. All tools will be provided",
-   "venue": "",
-   "city": "",
-   "state": "",
+   "description": "Join Carolina Mountain Club and Pisgah Area SORBA for a collaborative workday in Bent Creek! Trail: Sleepy Gap Meeting Location: Sleepy Gap Viewpoint parking lot (off the parkway) Meeting time: 9:00am Come lend a hand as we work together to maintain and improve the trails we all love. No experience is necessary\u2014our crew leaders will provide tools, guidance, and instruction. What to Bring: Required: Long pants, boots that cover your ankles, safety glasses, gloves, hardhat (bike helmets DO NOT count, but climbing helmets do), snacks/lunch and water. Note: Hardhats, gloves and safety glasses can be provided if needed. All tools will be provided",
+   "venue": "Sleepy Gap View point, Blue Ridge Pkwy, Arden, NC, USA",
+   "city": "Arden",
+   "state": "NC",
    "source": "pisgah-area-sorba",
    "source_name": "Pisgah Area SORBA",
    "source_url": "https://www.pisgahareasorba.org/",
@@ -62,7 +62,7 @@
    "category_basis": "rule",
    "discipline": "mtb",
    "uid": "10e5e360fcddd515",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   }
  ]
 }
